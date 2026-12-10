@@ -1,0 +1,1 @@
+This line is added to a branch created from remote repo.
