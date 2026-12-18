@@ -13,5 +13,12 @@ pipeline {
                 echo "Hello world from Second Stage"
             }
         }
+
+        stage("Third Stage"){
+            steps{
+                echo "Hello world from Third Stage"
+            }
+        }
+        
     }
 }
